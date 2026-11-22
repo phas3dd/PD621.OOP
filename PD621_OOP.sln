@@ -13,6 +13,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "01_OOP", "01_OOP\01_OOP.vcx
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "18_Aggregation_Composition", "18_Aggregation_Composition\18_Aggregation_Composition.vcxproj", "{90192A32-E452-4B57-9BA2-B38262E6F3C9}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_UnificatedLissts", "03_UnificatedLissts\03_UnificatedLissts.vcxproj", "{4B67896F-7635-477C-A14F-15F9D1E85428}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -61,6 +63,14 @@ Global
 		{90192A32-E452-4B57-9BA2-B38262E6F3C9}.Release|x64.Build.0 = Release|x64
 		{90192A32-E452-4B57-9BA2-B38262E6F3C9}.Release|x86.ActiveCfg = Release|Win32
 		{90192A32-E452-4B57-9BA2-B38262E6F3C9}.Release|x86.Build.0 = Release|Win32
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Debug|x64.ActiveCfg = Debug|x64
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Debug|x64.Build.0 = Debug|x64
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Debug|x86.ActiveCfg = Debug|Win32
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Debug|x86.Build.0 = Debug|Win32
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x64.ActiveCfg = Release|x64
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x64.Build.0 = Release|x64
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x86.ActiveCfg = Release|Win32
+		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
