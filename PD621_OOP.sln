@@ -15,6 +15,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "18_Aggregation_Composition"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "03_UnificatedLissts", "03_UnificatedLissts\03_UnificatedLissts.vcxproj", "{4B67896F-7635-477C-A14F-15F9D1E85428}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MusorDrop", "MusorDrop\MusorDrop.vcxproj", "{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "04_Delegation", "04_Delegation\04_Delegation.vcxproj", "{FEC43889-4620-4455-A542-C5BCC4303A48}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -71,6 +75,22 @@ Global
 		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x64.Build.0 = Release|x64
 		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x86.ActiveCfg = Release|Win32
 		{4B67896F-7635-477C-A14F-15F9D1E85428}.Release|x86.Build.0 = Release|Win32
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Debug|x64.ActiveCfg = Debug|x64
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Debug|x64.Build.0 = Debug|x64
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Debug|x86.ActiveCfg = Debug|Win32
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Debug|x86.Build.0 = Debug|Win32
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Release|x64.ActiveCfg = Release|x64
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Release|x64.Build.0 = Release|x64
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Release|x86.ActiveCfg = Release|Win32
+		{C139B38C-1B53-4F6F-9E26-B122C6B1DDAE}.Release|x86.Build.0 = Release|Win32
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Debug|x64.ActiveCfg = Debug|x64
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Debug|x64.Build.0 = Debug|x64
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Debug|x86.ActiveCfg = Debug|Win32
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Debug|x86.Build.0 = Debug|Win32
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Release|x64.ActiveCfg = Release|x64
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Release|x64.Build.0 = Release|x64
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Release|x86.ActiveCfg = Release|Win32
+		{FEC43889-4620-4455-A542-C5BCC4303A48}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
